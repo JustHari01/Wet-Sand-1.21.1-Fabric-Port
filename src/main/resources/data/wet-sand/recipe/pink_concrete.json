@@ -1,0 +1,106 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "concrete",
+  "ingredients": [
+    {
+      "item": "minecraft:pink_dye"
+    },
+    {
+      "item": "gravel"
+    },
+    {
+      "item": "gravel"
+    },
+    {
+      "item": "gravel"
+    },
+    {
+      "item": "gravel"
+    },
+    [
+      {
+        "item": "wet-sand:moist_sand"
+      },
+      {
+        "item": "wet-sand:wet_sand"
+      },
+      {
+        "item": "wet-sand:soaked_sand"
+      },
+      {
+        "item": "wet-sand:slimed_moist_sand"
+      },
+      {
+        "item": "wet-sand:slimed_wet_sand"
+      },
+      {
+        "item": "wet-sand:slimed_soaked_sand"
+      }
+    ],
+    [
+      {
+        "item": "wet-sand:moist_sand"
+      },
+      {
+        "item": "wet-sand:wet_sand"
+      },
+      {
+        "item": "wet-sand:soaked_sand"
+      },
+      {
+        "item": "wet-sand:slimed_moist_sand"
+      },
+      {
+        "item": "wet-sand:slimed_wet_sand"
+      },
+      {
+        "item": "wet-sand:slimed_soaked_sand"
+      }
+    ],
+    [
+      {
+        "item": "wet-sand:moist_sand"
+      },
+      {
+        "item": "wet-sand:wet_sand"
+      },
+      {
+        "item": "wet-sand:soaked_sand"
+      },
+      {
+        "item": "wet-sand:slimed_moist_sand"
+      },
+      {
+        "item": "wet-sand:slimed_wet_sand"
+      },
+      {
+        "item": "wet-sand:slimed_soaked_sand"
+      }
+    ],
+    [
+      {
+        "item": "wet-sand:moist_sand"
+      },
+      {
+        "item": "wet-sand:wet_sand"
+      },
+      {
+        "item": "wet-sand:soaked_sand"
+      },
+      {
+        "item": "wet-sand:slimed_moist_sand"
+      },
+      {
+        "item": "wet-sand:slimed_wet_sand"
+      },
+      {
+        "item": "wet-sand:slimed_soaked_sand"
+      }
+    ]
+  ],
+  "result": {
+    "id": "minecraft:pink_concrete",
+    "count": 8
+  }
+}

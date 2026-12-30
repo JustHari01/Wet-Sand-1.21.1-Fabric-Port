@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "slimed_concrete_powder",
+  "ingredients": [
+    {
+      "item": "minecraft:slime_ball"
+    },
+    {
+      "item": "minecraft:magenta_concrete_powder"
+    }
+  ],
+  "result": {
+    "id": "wet-sand:slimed_magenta_concrete_powder",
+    "count": 1
+  }
+}

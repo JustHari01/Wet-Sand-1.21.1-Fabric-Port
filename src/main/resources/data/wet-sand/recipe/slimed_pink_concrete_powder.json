@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "slimed_concrete_powder",
+  "ingredients": [
+    {
+      "item": "minecraft:pink_dye"
+    },
+    {
+      "item": "gravel"
+    },
+    {
+      "item": "gravel"
+    },
+    {
+      "item": "gravel"
+    },
+    {
+      "item": "gravel"
+    },
+    {
+      "item": "wet-sand:slimed_sand"
+    },
+    {
+      "item": "wet-sand:slimed_sand"
+    },
+    {
+      "item": "wet-sand:slimed_sand"
+    },
+    {
+      "item": "wet-sand:slimed_sand"
+    }
+  ],
+  "result": {
+    "id": "wet-sand:slimed_pink_concrete_powder",
+    "count": 8
+  }
+}
